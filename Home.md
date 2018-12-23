@@ -21,4 +21,9 @@ This shader can be separated into different categories depending on their main f
 - A **vertex shader** runs once for each of the vertexes of the mesh it's attached to and it's usually made to hold the vertex's traits, like its position and color.
 - A **pixel or fragment shader** is applied individually to each pixel in order to get more precise effects by modifying its traits without affecting the original mesh.
 - A **geometric shader** is a more specific kind of shader used in order to modify a mesh's geometry by adding new primitives to it.
-- A **tessellation shader** used to change the polygonage of a mesh depending usually on the distance to the camera in order to have better quality the closer it gets.
+- A **tessellation shader** used to change the polygon of a mesh depending usually on the distance to the camera in order to have better quality the closer it gets.
+
+### Repository
+
+- If you want to download new releases or just check the source code, you can go to our repository:
+https://github.com/AWDaM/Edgyne
