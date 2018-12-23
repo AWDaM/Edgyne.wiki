@@ -23,6 +23,12 @@ This shader can be separated into different categories depending on their main f
 - A **geometric shader** is a more specific kind of shader used in order to modify a mesh's geometry by adding new primitives to it.
 - A **tessellation shader** used to change the polygon of a mesh depending usually on the distance to the camera in order to have better quality the closer it gets.
 
+### Display
+
+![Alt Text](https://gyazo.com/dfd3213d3c32ce884529a9b1ec89f02d.gif)
+
+![Alt Text](https://gyazo.com/a32a1c9cb88b683a2d2884938b297430.gif)
+
 ### Repository
 
 - If you want to download new releases or just check the source code, you can go to our repository:
